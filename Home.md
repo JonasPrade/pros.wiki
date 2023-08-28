@@ -1,6 +1,6 @@
 # HowTo
 
-## Manipulate Geodät and DB
+## Manipulate Geodata and DB
 
 ### Change railway station or railway line to ProjectContent
 - correct the relation in the database
